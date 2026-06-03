@@ -1,4 +1,21 @@
 body {
     font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
     text-align: center;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+h1 {
+    color: #00bfff;
+}
+
+img {
+    width: 500px;
+    max-width: 90%;
+    border-radius: 10px;
+    margin-top: 20px;
 }
